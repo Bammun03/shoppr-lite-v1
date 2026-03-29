@@ -1,0 +1,40 @@
+.wrap {
+  background: var(--off-white);
+  border: 1.5px solid var(--g1);
+  border-radius: var(--r-lg);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: background var(--t-base), border-color var(--t-base);
+}
+.eligible {
+  background: var(--grn-bg, #f0fdf4);
+  border-color: #86efac;
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.iconGold  { color: var(--gold); flex-shrink: 0; }
+.iconGreen { color: var(--green, #16a34a); flex-shrink: 0; }
+.label { font-size: 0.875rem; color: var(--dark); }
+.label strong { color: var(--black); }
+.eligible .label { color: var(--green, #16a34a); font-weight: 600; }
+
+.track {
+  height: 5px;
+  background: var(--g1);
+  border-radius: var(--r-pill);
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), var(--gold-lt));
+  border-radius: var(--r-pill);
+  transition: width 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.eligible .fill { background: linear-gradient(90deg, #4ade80, #16a34a); }
+
+.hint { font-size: 0.75rem; color: var(--g3); }

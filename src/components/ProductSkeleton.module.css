@@ -1,0 +1,19 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+.card {
+  background: var(--white);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  border: 1px solid var(--g1);
+}
+.img   { width: 100%; aspect-ratio: 1; border-radius: 0; }
+.body  { padding: 0.875rem 1rem 1.125rem; display: flex; flex-direction: column; gap: 0.75rem; }
+.tag   { height: 11px; width: 56px; border-radius: 4px; }
+.t1    { height: 15px; width: 100%; border-radius: 4px; }
+.t2    { height: 15px; width: 68%; border-radius: 4px; }
+.meta  { display: flex; justify-content: space-between; margin-top: 0.5rem; }
+.price { height: 18px; width: 56px; border-radius: 4px; }
+.stars { height: 13px; width: 70px; border-radius: 4px; }

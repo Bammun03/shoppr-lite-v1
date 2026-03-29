@@ -1,0 +1,148 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  border: 1px solid var(--g1);
+  box-shadow: var(--sh-sm);
+  transition: box-shadow var(--t-base), transform var(--t-base), border-color var(--t-base);
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.card:hover {
+  box-shadow: var(--sh-md);
+  transform: translateY(-5px);
+  border-color: var(--g2);
+}
+
+/* Image wrapper */
+.imgWrap {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--off-white);
+}
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.card:hover .img {
+  transform: scale(1.07);
+}
+
+/* Out of stock overlay */
+.oosBadge {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.oosBadge span {
+  background: var(--black);
+  color: var(--white);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.4rem 1rem;
+  border-radius: var(--r-pill);
+}
+
+/* Add to cart button - slides up on hover */
+.addBtn {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(8px);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.5rem 1.125rem;
+  border-radius: var(--r-pill);
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  transition: opacity var(--t-base), transform var(--t-base), background var(--t-fast);
+}
+.card:hover .addBtn {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+.addBtn:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+.addBtn:disabled { display: none; }
+
+.addedBtn {
+  background: var(--green, #16A34A) !important;
+  color: var(--white) !important;
+  opacity: 1 !important;
+  pointer-events: none !important;
+  transform: translateX(-50%) translateY(0) !important;
+}
+
+/* Body */
+.body {
+  padding: 0.875rem 1rem 1.125rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+.cat {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--g3);
+}
+.title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--black);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 0.125rem;
+}
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 0.625rem;
+}
+.price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--black);
+}
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.rval {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--g3);
+}

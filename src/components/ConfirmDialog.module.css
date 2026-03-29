@@ -1,0 +1,50 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: fadeIn 0.15s ease;
+}
+.dialog {
+  background: var(--white);
+  border-radius: var(--r-xl);
+  padding: 2.25rem 2rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: var(--sh-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  animation: scaleIn 0.2s ease;
+}
+.iconWrap {
+  width: 56px; height: 56px;
+  background: var(--red-bg);
+  color: var(--red);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--black);
+}
+.msg {
+  font-size: 0.9375rem;
+  color: var(--g4);
+  line-height: 1.6;
+}
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+.actions .btn { flex: 1; }

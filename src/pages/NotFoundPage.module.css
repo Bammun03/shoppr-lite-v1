@@ -1,0 +1,28 @@
+.page {
+  min-height: 70vh;
+  display: flex; align-items: center; justify-content: center;
+  padding: 4rem 1.5rem;
+}
+.inner {
+  text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 1.25rem;
+  max-width: 480px;
+}
+.code {
+  font-size: 7rem; font-weight: 900; color: var(--g1);
+  letter-spacing: -.04em; line-height: 1;
+}
+.iconWrap {
+  width: 72px; height: 72px;
+  background: var(--off-white); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--g3);
+}
+.title { font-size: 2rem; font-weight: 900; color: var(--black); letter-spacing: -.02em; }
+.sub   { font-size: .9375rem; color: var(--g4); line-height: 1.65; }
+.path  {
+  background: var(--off-white); padding: .1rem .4rem;
+  border-radius: var(--r-sm); font-size: .875rem;
+  color: var(--black); font-family: monospace;
+}
+.actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: .5rem; }
